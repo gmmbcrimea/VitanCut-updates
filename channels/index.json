@@ -66,6 +66,24 @@
         "Это предварительная версия Preview. Стабильная ветка Release остаётся на версии 1.3.22."
       ],
       "downloadUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/download/build-46847223946-1/VitanCut-portable-win-x64-1.3.23.zip"
+    },
+    {
+      "version": "1.3.23-preview.2-hotfix.1",
+      "line": "preview/1.3.23-preview.2",
+      "kind": "hotfix",
+      "id": "preview/46858751808/1",
+      "downloadUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/download/build-46858751808-1/VitanCut-portable-win-x64-1.3.23.zip",
+      "channel": "preview",
+      "sha256": "9bf048eaebd768911abe2978904bbeb83b3215da840b466f20fc08df1870e954",
+      "numericVersion": "1.3.23.0",
+      "releaseUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/tag/build-46858751808-1",
+      "sequence": 1796206350742,
+      "fixes": [
+        "Исправлено отображение прогресса скачивания обновлений через новый каталог: полоса и проценты теперь обновляются во время загрузки.",
+        "Для уже скачанного и проверенного пакета отображается завершённая загрузка без повторного скачивания.",
+        "Если сервер не передаёт размер файла, индикатор показывает загрузку без процентов до её завершения.",
+        "Хотфикс предназначен только для пользователей 1.3.23-preview.2 с включённым получением хотфиксов."
+      ]
     }
   ]
 }
