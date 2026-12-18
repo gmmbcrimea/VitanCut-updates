@@ -1,4 +1,5 @@
 {
+  "schemaVersion": 1,
   "packages": [
     {
       "kind": "update",
@@ -365,7 +366,25 @@
       "releaseUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/tag/build-50278392430-1",
       "sequence": 1797590525077,
       "kind": "hotfix"
+    },
+    {
+      "channel": "release",
+      "fixes": [
+        "Добавлено резервное сохранение в выбранную папку, если облако недоступно. Приложение проверяет занятость базы, объединяет независимые изменения и предлагает выбор по конфликтующим записям. Отложенная запись проверяется при следующем запуске.",
+        "Обновлено окно синхронизации: встроенный заголовок, состояния облачного и резервного сохранения и кнопки выбора действия.",
+        "В зимнем режиме снег осыпается при прокрутке, а сугробы растут плавнее. Фон светлой темы затемнён для контраста.",
+        "В исходники добавлена миграция Supabase для сохранения логотипов заказчиков в облачном снимке. Для облачного исправления миграцию нужно применить отдельно.",
+        "Сохранены исправления предыдущих хотфиксов Release."
+      ],
+      "line": "release/1.4.0",
+      "downloadUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/download/build-50302126925-1/VitanCut-portable-win-x64-1.4.0.zip",
+      "kind": "hotfix",
+      "sha256": "f87ff80ddf030aa34c90323e9d4ec8f4d4fe4101d5b8715fd4d5d2b1591f5267",
+      "id": "release/50302126925/1",
+      "numericVersion": "1.4.0.0",
+      "releaseUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/tag/build-50302126925-1",
+      "version": "1.4.0-hotfix.3",
+      "sequence": 1797599447841
     }
-  ],
-  "schemaVersion": 1
+  ]
 }
