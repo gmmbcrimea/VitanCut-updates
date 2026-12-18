@@ -349,6 +349,22 @@
       "channel": "release",
       "downloadUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/download/build-50271144745-1/VitanCut-portable-win-x64-1.4.0.zip",
       "line": "release/1.4.0"
+    },
+    {
+      "fixes": [
+        "Исправлен шлейф снега при прокрутке списков: сугробы внутри движущегося списка исчезают сразу и снова накапливаются после остановки.",
+        "Снегопад и сугробы на неподвижных блоках не затронуты. Исправления первого хотфикса сохранены."
+      ],
+      "id": "release/50278392430/1",
+      "sha256": "e32d69d0124ba3ecf8a308aa0de922f9d0958a8666b99bb30a64892d38d3f8d4",
+      "downloadUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/download/build-50278392430-1/VitanCut-portable-win-x64-1.4.0.zip",
+      "channel": "release",
+      "version": "1.4.0-hotfix.2",
+      "numericVersion": "1.4.0.0",
+      "line": "release/1.4.0",
+      "releaseUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/tag/build-50278392430-1",
+      "sequence": 1797590525077,
+      "kind": "hotfix"
     }
   ],
   "schemaVersion": 1
