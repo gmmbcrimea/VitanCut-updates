@@ -1,4 +1,5 @@
 {
+  "schemaVersion": 1,
   "packages": [
     {
       "kind": "update",
@@ -249,7 +250,25 @@
       "line": "release/1.3.23",
       "id": "release/49759794985/1",
       "channel": "release"
+    },
+    {
+      "sha256": "8c3223dc5b6aba04e1ed4b7c0745c53a64a9efab9010c84e66df6d5925f4a7c0",
+      "releaseUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/tag/build-50254815452-1",
+      "numericVersion": "1.3.23.0",
+      "downloadUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/download/build-50254815452-1/VitanCut-portable-win-x64-1.3.23.zip",
+      "channel": "preview",
+      "sequence": 1797581633016,
+      "id": "preview/50254815452/1",
+      "line": "preview/1.3.23-preview.6",
+      "fixes": [
+        "В списке изделий проекта и карточке изделия показана цена за штуку с учётом зарплаты по ставке за м². Фиксированные выплаты в неё не входят.",
+        "На широком экране список изделий занимает три четверти ширины, список зарплат — одну четверть.",
+        "Добавлены числовые барабаны для количества изделий и деталей, подрезки и зазора. Ручной ввод сохранён.",
+        "Обновлено оформление настроек: круглые палитры раскроя, фиксированный размер окна и отображение установленной версии.",
+        "Включены исправления прокрутки карточки изделия, диагностики ошибок WinUI и зимнего оформления из хотфиксов Release."
+      ],
+      "version": "1.3.23-preview.6",
+      "kind": "update"
     }
-  ],
-  "schemaVersion": 1
+  ]
 }
