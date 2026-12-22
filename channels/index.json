@@ -385,6 +385,22 @@
       "releaseUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/tag/build-50302126925-1",
       "version": "1.4.0-hotfix.3",
       "sequence": 1797599447841
+    },
+    {
+      "channel": "release",
+      "downloadUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/download/build-51071478977-1/VitanCut-portable-win-x64-1.4.0.zip",
+      "kind": "hotfix",
+      "numericVersion": "1.4.0.0",
+      "releaseUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/tag/build-51071478977-1",
+      "sha256": "bb8626cb540f20744e7d3c39cb84442daa953906cfbb5a88b964dd7f5511719b",
+      "fixes": [
+        "При сворачивании активного дочернего окна фокус возвращается главному окну Vitan-Cut, а не другому приложению.",
+        "Исправления предыдущих хотфиксов Release сохранены."
+      ],
+      "sequence": 1797946674626,
+      "id": "release/51071478977/1",
+      "line": "release/1.4.0",
+      "version": "1.4.0-hotfix.4"
     }
   ]
 }
