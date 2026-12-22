@@ -401,6 +401,24 @@
       "id": "release/51071478977/1",
       "line": "release/1.4.0",
       "version": "1.4.0-hotfix.4"
+    },
+    {
+      "version": "1.4.0-hotfix.5",
+      "numericVersion": "1.4.0.0",
+      "channel": "release",
+      "fixes": [
+        "После аварийного завершения можно восстановить открытые карточки изделий из локальных черновиков.",
+        "Исправлен вылет при очистке или вводе некорректного количества в карточке изделия.",
+        "Барабан выбора числа стал компактнее.",
+        "При закрытии активного дочернего окна фокус возвращается главному окну Vitan-Cut."
+      ],
+      "id": "release/51081281039/1",
+      "sequence": 1797949417822,
+      "line": "release/1.4.0",
+      "releaseUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/tag/build-51081281039-1",
+      "sha256": "2e09cb1c799d2b5d59a80c366239c72e0714b767f53f1c5d1a4a998ece4cc04d",
+      "kind": "hotfix",
+      "downloadUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/download/build-51081281039-1/VitanCut-portable-win-x64-1.4.0.zip"
     }
   ]
 }
