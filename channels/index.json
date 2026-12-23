@@ -1,5 +1,4 @@
 {
-  "schemaVersion": 1,
   "packages": [
     {
       "kind": "update",
@@ -419,6 +418,22 @@
       "sha256": "2e09cb1c799d2b5d59a80c366239c72e0714b767f53f1c5d1a4a998ece4cc04d",
       "kind": "hotfix",
       "downloadUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/download/build-51081281039-1/VitanCut-portable-win-x64-1.4.0.zip"
+    },
+    {
+      "fixes": [
+        "Барабан выбора количества обновляется сразу при вводе допустимого числа, без нажатия Enter."
+      ],
+      "channel": "release",
+      "downloadUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/download/build-51294142787-1/VitanCut-portable-win-x64-1.4.0.zip",
+      "sequence": 1798016905011,
+      "sha256": "edfc4bc5b1d053df50e24517d45125c307aa0947997d3de314a189dc4156303e",
+      "id": "release/51294142787/1",
+      "version": "1.4.0-hotfix.6",
+      "line": "release/1.4.0",
+      "releaseUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/tag/build-51294142787-1",
+      "kind": "hotfix",
+      "numericVersion": "1.4.0.0"
     }
-  ]
+  ],
+  "schemaVersion": 1
 }
