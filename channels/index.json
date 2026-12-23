@@ -1,4 +1,5 @@
 {
+  "schemaVersion": 1,
   "packages": [
     {
       "kind": "update",
@@ -525,7 +526,22 @@
       "numericVersion": "1.4.2.0",
       "sequence": 1798023466365,
       "downloadUrl": "https://github.com/gmmbcrimea/VitanCut/releases/download/v1.4.2/VitanCut-portable-win-x64-1.4.2.zip"
+    },
+    {
+      "fixes": [
+        "Скруглены углы плашек и убрана квадратная внешняя рамка центра уведомлений.",
+        "В зимней теме снег осыпается с плашки в начале анимации закрытия."
+      ],
+      "id": "release/51330605992/1",
+      "sequence": 1798028403350,
+      "numericVersion": "1.4.2.0",
+      "downloadUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/download/build-51330605992-1/VitanCut-portable-win-x64-1.4.2.zip",
+      "sha256": "4cdf99accd3f1884f1421eac8d4b133fc8a6a05a069e4bffe200f56d8ef1b155",
+      "channel": "release",
+      "releaseUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/tag/build-51330605992-1",
+      "version": "1.4.2-hotfix.1",
+      "kind": "hotfix",
+      "line": "release/1.4.2"
     }
-  ],
-  "schemaVersion": 1
+  ]
 }
