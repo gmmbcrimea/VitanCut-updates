@@ -1,4 +1,5 @@
 {
+  "schemaVersion": 1,
   "packages": [
     {
       "kind": "update",
@@ -433,7 +434,23 @@
       "releaseUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/tag/build-51294142787-1",
       "kind": "hotfix",
       "numericVersion": "1.4.0.0"
+    },
+    {
+      "downloadUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/download/build-51298050277-1/VitanCut-portable-win-x64-1.4.1.zip",
+      "id": "preview/51298050277/1",
+      "version": "1.4.1-preview.1",
+      "releaseUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/tag/build-51298050277-1",
+      "fixes": [
+        "В пиломатериалы добавлена группа «ЛДСП 16 мм цветное» с 62 декорами Kronospan, включая «Шампань».",
+        "У каждого декора свои настройки цены и листа. Декоры можно добавлять, редактировать и удалять, если они не используются.",
+        "В карточке изделия доступен выбор декора с цветовым образцом."
+      ],
+      "sha256": "04bf13ee203c37b3326a75092cfb5a6c359feba5f8fe3aaa96976f4aa3c159c8",
+      "kind": "update",
+      "sequence": 1798018125473,
+      "numericVersion": "1.4.1.0",
+      "line": "preview/1.4.1-preview.1",
+      "channel": "preview"
     }
-  ],
-  "schemaVersion": 1
+  ]
 }
