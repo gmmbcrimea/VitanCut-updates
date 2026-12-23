@@ -1,5 +1,4 @@
 {
-  "schemaVersion": 1,
   "packages": [
     {
       "kind": "update",
@@ -469,6 +468,23 @@
       "numericVersion": "1.4.1.0",
       "releaseUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/tag/build-51302687391-1",
       "channel": "preview"
+    },
+    {
+      "line": "preview/1.4.1-preview.2",
+      "releaseUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/tag/build-51306133528-1",
+      "sequence": 1798020664361,
+      "kind": "hotfix",
+      "downloadUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/download/build-51306133528-1/VitanCut-portable-win-x64-1.4.1.zip",
+      "sha256": "985ddcd7544a238e8b6cb21c2bdd176f8117cbab7a300113d3709c2a2708b843",
+      "version": "1.4.1-preview.2-hotfix.1",
+      "fixes": [
+        "Цветное ЛДСП учитывается в квадратуре изделия и проекта, зарплате за квадратный метр и стоимости ЛДСП.",
+        "Цветные декоры включаются в раскрой и деталировку ДСП независимо от названия цвета."
+      ],
+      "id": "preview/51306133528/1",
+      "numericVersion": "1.4.1.0",
+      "channel": "preview"
     }
-  ]
+  ],
+  "schemaVersion": 1
 }
