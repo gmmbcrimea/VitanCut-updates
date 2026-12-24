@@ -1,5 +1,4 @@
 {
-  "schemaVersion": 1,
   "packages": [
     {
       "kind": "update",
@@ -613,6 +612,22 @@
       "channel": "release",
       "downloadUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/download/build-51548199726-1/VitanCut-portable-win-x64-1.4.3.zip",
       "line": "release/1.4.3"
+    },
+    {
+      "numericVersion": "1.4.3.0",
+      "sha256": "425b01f8c250517a7674d23b64243eb1f1e753ab8cf7f6b1128804bd9a569a80",
+      "sequence": 1798102873249,
+      "kind": "hotfix",
+      "downloadUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/download/build-51550998755-1/VitanCut-portable-win-x64-1.4.3.zip",
+      "line": "release/1.4.3",
+      "releaseUrl": "https://github.com/gmmbcrimea/VitanCut-updates/releases/tag/build-51550998755-1",
+      "fixes": [
+        "При проверке занятости резервной базы срок действия конфликтных копий блокировки переносится в файл без суффикса. Активные копии не удаляются."
+      ],
+      "channel": "release",
+      "id": "release/51550998755/1",
+      "version": "1.4.3-hotfix.4"
     }
-  ]
+  ],
+  "schemaVersion": 1
 }
